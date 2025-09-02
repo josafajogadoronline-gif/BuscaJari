@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUSCA JARI - Publicar</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>BUSCA JARI</h1>
+        <button>Buscar</button>
+    </header>
+    <nav>
+        <a href="#">Página Principal</a>
+        <a href="#">Entrar/Cadastrar</a>
+        <a href="#" class="active">Publicar</a>
+        <a href="#">Sobre</a>
+    </nav>
+    <main>
+        <form id="publish-form">
+            <label>Upload de arquivo</label>
+            <div class="upload-box" id="upload-box">
+                <input type="file" id="file-input" style="display: none;">
+                <span class="plus">+</span>
+                <p>Adicionar um arquivo</p>
+            </div>
+            <label>Mensagem</label>
+            <p class="message-info">Deixe sua mensagem de até 100 caracteres</p>
+            <textarea id="message" placeholder="" maxlength="100"></textarea>
+            <button type="submit">PUBLICAR</button>
+        </form>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>
